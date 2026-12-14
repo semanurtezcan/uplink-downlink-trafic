@@ -1,7 +1,6 @@
 # OPNET gecici/derleme dosyalari
 *.ef.bak
 *.lk
-*.ov
 *.dll
 *.obj
 *.pdb
