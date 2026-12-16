@@ -23,7 +23,7 @@ Konu listesindeki hazır modellerin tamamı kullanıldı: wimax_bs_router, wimax
 - **Uplink (UL) akışı:** istemci SS_i → BS → FTP_Server. Bu yön FTP Put (yükleme) trafiğiyle üretilir.
 - **Downlink (DL) akışı:** FTP_Server → BS → istemci SS_i. Bu yön FTP Get (indirme) trafiğiyle üretilir.
 
-Sunucu da bir SS olduğu için her akış hava arayüzünü iki kez geçer: bir kez uplink'te SS→BS, bir kez downlink'te BS→SS. Bu, raporda bir sınırlılık olarak yorumlanmıştır (bkz. bölüm 8).
+Sunucu da bir SS olduğu için her akış hava arayüzünü iki kez geçer: bir kez uplink'te SS→BS, bir kez downlink'te BS→SS. Bu, sunumda bir sınırlılık olarak yorumlanmıştır (bkz. bölüm 8).
 
 ## 3. Trafik tasarımı (toplam yük sabit)
 Her istemci SS'de iki FTP uygulaması aynı anda çalışır:

@@ -1,9 +1,0 @@
-# OPNET gecici/derleme dosyalari
-*.ef.bak
-*.lk
-*.dll
-*.obj
-*.pdb
-*.i0.*
-~*
-Thumbs.db

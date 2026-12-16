@@ -23,9 +23,9 @@ KLASORLER
     *-S1_UL25.*, *-S2_UL50.*, *-S3_UL75.*
                                   senaryo dosyalari (.seq, .nt.m, .pb.m, .cml)
     *-DES-1.ov / .ot / .ef        simulasyon sonuc ve ayar dosyalari
-- rapor/O25_2211502051_rapor.pptx  kisa rapor (PPT): amac, topoloji, parametre
-                                  tablosu, sonuc grafikleri, yorumlar, kaynaklar
-- sunum/O25_2211502051_sunum.pptx  sunum dosyasi (konusmaci notlari ile)
+- sunum/O25_2211502051_sunum.pptx  kisa rapor / sunum (PPT): amac, topoloji,
+                                  parametre tablolari, sonuc grafikleri,
+                                  yorumlar, kaynaklar
 - olcum_dosyalari/                grafiklerin dayandigi veriler (CSV)
     ham_opnet_export/             OPNET'in "Export Graph Data to Spreadsheet"
                                   ile yazdigi ham dosyalar (sekme ayrilmis)
@@ -69,6 +69,6 @@ OLCUM DOSYALARI HAKKINDA
 - Degerler OPNET'in time_average gosterimidir (6 s aralikli), t=0'dan
   baslayan birikimli ortalamadir.
 - Uygulama trafigi 100. saniyede baslar. Throughput degerlerinin trafik
-  donemi (100-594 s) ortalamasi = time_average x 594 / 494 (raporda "*").
+  donemi (100-594 s) ortalamasi = time_average x 594 / 494 (docs/senaryo_plani.md).
 - "#N/A": o anda veri ulasmadi. Bu degerler sifir gecikme olarak
   yorumlanmamalidir.
