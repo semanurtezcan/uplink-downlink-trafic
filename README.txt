@@ -1,6 +1,6 @@
 O25 - WiMAX Aginda Uplink ve Downlink Trafik Dagilimi
 Kablosuz Aglar Dersi 2026-2027
-Semanur Tezcan - 2211502051
+Sema Nur Tezcan - 2211502051
 
 ARASTIRMA SORUSU
 Ayni toplam sunulan yukun %25, %50 ve %75'i uplink yonunde uretildiginde,
