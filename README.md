@@ -12,4 +12,6 @@ Ortam: OPNET 14.0 Educational (Project Editor).
 - `opnet_proje/` – OPNET proje ve senaryo dosyaları
 - `olcum_dosyalari/` – OPNET'ten dışa aktarılan ham istatistikler
 - `ekran_goruntuleri/` – OPNET'ten alınan ekran görüntüleri
-- `sunum/` – rapor (PPT)
+- `rapor/` – kısa rapor (PPT)
+- `sunum/` – sunum (konuşmacı notlu PPT)
+- `docs/` – senaryo planı ve sonuç özeti

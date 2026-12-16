@@ -85,6 +85,15 @@ Grafikler Results Browser'da üç senaryo üst üste (Overlaid Statistics, time_
 | Ftp Upload Response Time (sec) | 1.68 | 1.73 | 1.53 |
 | Ftp Download Response Time (sec) | 2.17 | 1.62 | 1.03 |
 
+**Trafik dönemi ortalaması:** time_average, t = 0'dan başlayan birikimli ortalamadır; trafik ise 100. saniyede başlar. Throughput değerlerinin 100–594 s ortalaması = time_average × 594/494:
+- BS: 215.5k / 215.9k / 215.7k bits/sec
+- Sunucu: 57.4k / 108.2k / 158.7k bits/sec
+- SS_1: 31.7k / 21.6k / 11.5k bits/sec
+- SS_1 Traffic Sent: 11.7k / 21.8k / 32.0k bits/sec
+- FTP goodput: 25 460 bytes/sec
+
+Bunlar tasarlanan 50/100/150 ve 30/20/10 kbit/s değerlerine protokol başlıkları eklenmiş hâlidir. Gecikme ve yanıt süresi düzeltilmez, çünkü yalnızca ulaşan paketlerin ortalamasıdır.
+
 BS Data Dropped yalnızca başlangıçta görülen küçük bir değerdir (en çok yaklaşık 35 bits/sec) ve üç senaryoda aynıdır. Zamanla azalır. Uygulama trafiği başlamadan (t < 100 s) gecikme grafiklerinde değer yoktur. Ham dosyalarda bu bölüm `#N/A` olarak görünür ve "veri ulaşmadı" anlamına gelir; sıfır gecikme olarak yorumlanmaz.
 
 ## 7. Yorum
@@ -99,7 +108,7 @@ BS Data Dropped yalnızca başlangıçta görülen küçük bir değerdir (en ç
   - UL ağırlıklı koşulda yük 5 istemci SS'nin uplink'lerine dağılır.
 - Sunucuya ulaşan UL paketlerinin gecikmesi, UL payı arttıkça biraz yükselir (42 → 66 ms).
 - **Download yanıt süresi** 2.17 s'den 1.03 s'ye iner; daha küçük dosya ve daha az kuyruk bunun nedenidir.
-- **Uygulama goodput'u** (Ftp Traffic Received) üç koşulda aynıdır, yaklaşık 21.2 kB/s. Tüm sunulan yük teslim edilmiştir; Data Dropped SS'lerde ve sunucuda 0'dır.
+- **Uygulama goodput'u** (Ftp Traffic Received) üç koşulda aynıdır: time_average 21.2 kB/s. Bu değer trafiğin olmadığı ilk 100 s'yi de içerir; trafik döneminde (100–594 s) 21.2 × 594/494 ≈ 25.5 kB/s ≈ 204 kbit/s'dir. Yani sunulan 200 kbit/s yükün tamamı teslim edilmiştir; Data Dropped SS'lerde ve sunucuda 0'dır.
 - **Daha iyi koşul:** Gecikme ve yanıt süresi açısından S3_UL75 en iyisidir. Throughput ve kayıp açısından üç koşul eşittir.
 
 ## 8. Sınırlılıklar
