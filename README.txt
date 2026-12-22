@@ -26,9 +26,9 @@ KLASORLER
 - sunum/O25_2211502051_sunum.pptx  kisa rapor / sunum (PPT): amac, topoloji,
                                   parametre tablolari, sonuc grafikleri,
                                   yorumlar, kaynaklar
-- olcum_dosyalari/                grafiklerin dayandigi veriler (CSV)
+- olcum_dosyalari/                grafiklerin dayandigi olcum verileri
     ham_opnet_export/             OPNET'in "Export Graph Data to Spreadsheet"
-                                  ile yazdigi ham dosyalar (sekme ayrilmis)
+                                  ile yazdigi ham dosyalar (sekme ayrilmis .txt)
 - ekran_goruntuleri/              OPNET'ten alinan ekran goruntuleri
 - docs/senaryo_plani.md           senaryo plani, parametre tablosu, sonuc ozeti
 
